@@ -1,4 +1,4 @@
 export const githubConfig = {
-  username: '[[GITHUB_USERNAME]]',
+  username: 'rw-teoh',
   hiddenRepos: [] as string[],
 }
