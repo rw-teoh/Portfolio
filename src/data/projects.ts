@@ -28,18 +28,18 @@ export type Project = {
 // PREVIEW ONLY: remove these five fixtures separately after feedback.
 const realProjects: Project[] = [
   {
-    id: 'preview-only-ring-project-1',
+    id: 'Project-1',
     title: {
-      en: 'PREVIEW ONLY: Project title one',
-      'zh-Hans': 'PREVIEW ONLY: 项目标题一',
-      de: 'PREVIEW ONLY: Projekttitel eins',
+      en: 'Attendance Management System',
+      'zh-Hans': '考勤管理系统',
+      de: 'Anwesenheitsmanagement-System',
     },
     description: {
-      en: 'PREVIEW ONLY: First ring preview description.',
-      'zh-Hans': 'PREVIEW ONLY: 第一张环形卡片预览说明。',
-      de: 'PREVIEW ONLY: Erste Ringvorschau-Beschreibung.',
+      en: 'A comprehensive attendance management system for tracking student attendance in school activities and generating reports.',
+      'zh-Hans': '一个全面的考勤管理系统，用于跟踪学生的学校活动出勤情况并生成报告。',
+      de: 'Ein umfassendes Anwesenheitsmanagement-System zur Verfolgung der Schüleranwesenheit in Schulaktivitäten und zur Erstellung von Berichten.',
     },
-    technologies: ['PREVIEW ONLY: [[TECH_1]]', 'PREVIEW ONLY: [[TECH_2]]'],
+    technologies: ['HTML/CSS/JavaScript', 'SQL', 'PHP'],
     image: {
       src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23EDE8E0'/%3E%3Crect x='24' y='24' width='272' height='132' rx='18' fill='%23FBF8F3' stroke='%23D4CABC' stroke-width='3'/%3E%3Ccircle cx='82' cy='78' r='28' fill='%23FF6A2B'/%3E%3Cpath d='M130 66h132M130 86h98M52 126h216' stroke='%2300716C' stroke-width='10' stroke-linecap='round'/%3E%3C/svg%3E",
       width: 320,
@@ -106,46 +106,46 @@ const realProjects: Project[] = [
     demoUrl: '#',
   },
   {
-    id: 'preview-only-ring-project-4',
+     id: 'Project-4',
     title: {
-      en: 'PREVIEW ONLY: Project title four',
-      'zh-Hans': 'PREVIEW ONLY: 项目标题四',
-      de: 'PREVIEW ONLY: Projekttitel vier',
+      en: 'Attendance Management System',
+      'zh-Hans': '考勤管理系统',
+      de: 'Anwesenheitsmanagement-System',
     },
     description: {
-      en: 'PREVIEW ONLY: Fourth ring preview description.',
-      'zh-Hans': 'PREVIEW ONLY: 第四张环形卡片预览说明。',
-      de: 'PREVIEW ONLY: Vierte Ringvorschau-Beschreibung.',
+      en: 'A comprehensive attendance management system for tracking student attendance in school activities and generating reports.',
+      'zh-Hans': '一个全面的考勤管理系统，用于跟踪学生的学校活动出勤情况并生成报告。',
+      de: 'Ein umfassendes Anwesenheitsmanagement-System zur Verfolgung der Schüleranwesenheit in Schulaktivitäten und zur Erstellung von Berichten.',
     },
-    technologies: ['PREVIEW ONLY: [[TECH_1]]', 'PREVIEW ONLY: [[TECH_2]]'],
+    technologies: ['HTML/CSS/JavaScript', 'SQL', 'PHP'],
     image: {
-      src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23EDE8E0'/%3E%3Crect x='28' y='28' width='264' height='124' rx='18' fill='%23FBF8F3' stroke='%23D4CABC' stroke-width='3'/%3E%3Crect x='58' y='54' width='204' height='18' rx='9' fill='%2300716C'/%3E%3Crect x='58' y='86' width='154' height='18' rx='9' fill='%23FF6A2B'/%3E%3Crect x='58' y='118' width='112' height='18' rx='9' fill='%23FFC72C'/%3E%3C/svg%3E",
+      src: '/projects/AttendanceSystem.png',
       width: 320,
       height: 180,
       alt: {
-        en: 'PREVIEW ONLY: Abstract thumbnail four',
-        'zh-Hans': 'PREVIEW ONLY: 抽象缩略图四',
-        de: 'PREVIEW ONLY: Abstraktes Vorschaubild vier',
+        en: 'Attendance management system showing an activity selector and a table of student attendance with checkboxes',
+        'zh-Hans': '考勤管理系统界面，显示活动选择器和带复选框的学生出勤表',
+        de: 'Anwesenheitsverwaltungssystem mit Aktivitätsauswahl und Tabelle mit Anwesenheits-Kontrollkästchen',
       },
     },
-    repositoryUrl: '#',
-    demoUrl: '#',
+    //repositoryUrl: '#',
+    //demoUrl: '#',
   },
   {
-    id: 'preview-only-ring-project-5',
+    id: 'Project-5',
     title: {
-      en: 'PREVIEW ONLY: Project title five',
-      'zh-Hans': 'PREVIEW ONLY: 项目标题五',
-      de: 'PREVIEW ONLY: Projekttitel fünf',
+      en: 'FTC Robot 25214',
+      'zh-Hans': 'FTC 机器人 25214',
+      de: 'FTC Roboter 25214',
     },
     description: {
-      en: 'PREVIEW ONLY: Fifth ring preview description.',
-      'zh-Hans': 'PREVIEW ONLY: 第五张环形卡片预览说明。',
-      de: 'PREVIEW ONLY: Fünfte Ringvorschau-Beschreibung.',
+      en: 'Collaborated with a team of six students to build a FTC competition robot, engineered for reliable teleoperated performance and efficient task completion.',
+      'zh-Hans': '与六名学生团队合作，打造了一款用于FTC比赛的机器人，旨在实现可靠的远程操作性能和高效的任务完成。',
+      de: 'In Zusammenarbeit mit einem Team von sechs Studenten wurde ein FTC-Wettbewerbsroboter entwickelt, der für zuverlässige Fernsteuerungsleistung und effiziente Aufgabenerfüllung konzipiert ist.',
     },
-    technologies: ['PREVIEW ONLY: [[TECH_1]]', 'PREVIEW ONLY: [[TECH_2]]'],
+    technologies: ['Robotics', 'Teamwork'],
     image: {
-      src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Crect width='320' height='180' fill='%23EDE8E0'/%3E%3Ccircle cx='160' cy='90' r='62' fill='%23FBF8F3' stroke='%23D4CABC' stroke-width='3'/%3E%3Ccircle cx='160' cy='90' r='38' fill='%23FF6A2B'/%3E%3Ccircle cx='160' cy='90' r='16' fill='%2300716C'/%3E%3Cpath d='M160 28v124M98 90h124' stroke='%23FFC72C' stroke-width='8'/%3E%3C/svg%3E",
+      src: "/projects/FTC25214.jpg",
       width: 320,
       height: 180,
       alt: {
@@ -154,16 +154,23 @@ const realProjects: Project[] = [
         de: 'PREVIEW ONLY: Abstraktes Vorschaubild fünf',
       },
     },
-    repositoryUrl: '#',
-    demoUrl: '#',
+    //repositoryUrl: '#',
+    //demoUrl: '#',
+    //can put comp video maybe?
   },
 ]
 
-const lockedProjects: Project[] = Array.from({ length: 5 }, (_, i) => ({
-  id: `locked-${i + 1}`,
-    title: { en: 'Locked', 'zh-Hans': '已锁定', de: 'Gesperrt' },
-  description: { en: '' },
-  locked: true,
-}))
+// How many "Locked" boxes to show after the real projects.
+const LOCKED_SLOTS = 3
 
-export const projects: Project[] = LOCK_PROJECTS ? lockedProjects : realProjects
+const makeLocked = (count: number, offset = 0): Project[] =>
+  Array.from({ length: count }, (_, i) => ({
+    id: `locked-${offset + i + 1}`,
+    title: { en: 'Locked', 'zh-Hans': '已锁定', de: 'Gesperrt' },
+    description: { en: '' },
+    locked: true,
+  }))
+
+export const projects: Project[] = LOCK_PROJECTS
+  ? makeLocked(realProjects.length + LOCKED_SLOTS)
+  : [...realProjects, ...makeLocked(LOCKED_SLOTS, realProjects.length)]
